@@ -100,22 +100,6 @@ SQL 쿼리 최적화와 본문 지연 로드
 
 <br>
 
-### NEVES
-
-`2025.08 ~ 2025.11` &nbsp; 팀 6인, 백엔드
-
-**대용량 블랙박스 영상을 클라우드에 실시간으로 적재하고 재생하는 MSA 서비스**
-
-회원가입과 이메일 인증 플로우, 인증 코드 발급과 만료, 즉시 무효화<br>
-메일 발송 서비스 연동, 발송 실패와 연결 실패 구분<br>
-템플릿 팩토리로 메일 종류 확장
-
-<img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=django" width="40" height="40" alt="Django" title="Django" /> <img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI" title="FastAPI" /> <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" />
-
-<a href="https://github.com/LuckyThreeSeven/WebApp"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://drive.google.com/file/d/1A-0m88RqwNocBRPxg8aXCVVHwPpvE6UF/view"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EC%9E%90%EB%A3%8C-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
-
-<br>
-
 <a href="https://solved.ac/profile/trackcamp">
   <img src="solvedac-trackcamp-v1.svg" alt="solved.ac trackcamp" width="560">
 </a>
